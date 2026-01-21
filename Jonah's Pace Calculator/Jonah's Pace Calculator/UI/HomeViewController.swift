@@ -135,9 +135,11 @@ class HomeViewController: UIViewController, UITextFieldDelegate {
         timeSecondField.text = ""
         
         distanceField.text = ""
+        distanceUnit.text = paceCalculator.distanceUnit.name
         
         paceMinuteField.text = ""
         paceSecondField.text = ""
+        paceUnit.text = paceCalculator.paceUnit.name
     }
     
     func getMaxCharactersInTextField(textField: UITextField) -> Int {

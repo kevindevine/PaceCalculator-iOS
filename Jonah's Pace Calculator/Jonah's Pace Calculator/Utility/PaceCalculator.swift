@@ -167,6 +167,7 @@ class PaceCalculator {
         timeSecond = nil
         
         distance = nil
+        distanceUnit = Distances.oneMile
         
         paceMinute = nil
         paceSecond = nil
